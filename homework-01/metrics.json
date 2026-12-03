@@ -1,0 +1,72 @@
+[
+    {
+        "name": "rest",
+        "prompt": "A person enjoying warm tea beside a quiet window with snow. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 7.921708700014278,
+        "image_path": "generated_images\\rest.png"
+    },
+    {
+        "name": "stress_relief",
+        "prompt": "A person walking through a peaceful green forest. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 4.910129399970174,
+        "image_path": "generated_images\\stress_relief.png"
+    },
+    {
+        "name": "exercise",
+        "prompt": "A person gently stretching in the morning sunlight. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 4.043813800206408,
+        "image_path": "generated_images\\exercise.png"
+    },
+    {
+        "name": "nutrition",
+        "prompt": "A person preparing a healthy homemade meal. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 3.48020359990187,
+        "image_path": "generated_images\\nutrition.png"
+    },
+    {
+        "name": "sleep",
+        "prompt": "A cozy bedroom with soft blankets and gentle moonlight. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 4.01878309994936,
+        "image_path": "generated_images\\sleep.png"
+    },
+    {
+        "name": "boundaries",
+        "prompt": "A closed laptop on a wooden desk at sunset. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 4.075129400007427,
+        "image_path": "generated_images\\boundaries.png"
+    },
+    {
+        "name": "hobbies",
+        "prompt": "A person reading a favorite book in a cozy armchair. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 3.4875562998931855,
+        "image_path": "generated_images\\hobbies.png"
+    },
+    {
+        "name": "friendship",
+        "prompt": "Two close friends talking in a quiet cafe. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 4.045122999930754,
+        "image_path": "generated_images\\friendship.png"
+    },
+    {
+        "name": "self_compassion",
+        "prompt": "A person carefully watering a small growing plant. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 3.491682399995625,
+        "image_path": "generated_images\\self_compassion.png"
+    },
+    {
+        "name": "life_balance",
+        "prompt": "A person watching the sunrise over peaceful mountains. A heartwarming wellness greeting card illustration, delicate watercolor painting, soft paper texture, warm muted pastel colors, gentle natural lighting, peaceful and comforting atmosphere, simple uncluttered composition, upper quarter mostly empty ivory paper, no text, no letters, no watermark",
+        "seed": 42,
+        "generation_time": 5.608220600057393,
+        "image_path": "generated_images\\life_balance.png"
+    }
+]
